@@ -15,3 +15,16 @@ Examples of controls (that fall under the definition).
 * Steering wheel
 
 *Note: These are not necessarily supported by this extension*
+
+##Special Control##
+There are also special controls. These are controls without inbuilt (in GameMaker) support for checking if it is released or pressed. This can however be done with help from the control buffer.  
+
+Special Controls:
+* ```ck_lalt```
+* ```ck_ralt```
+* ```ck_lcontrol```
+* ```ck_rcontrol```
+* ```ck_lshift```
+* ```ck_rshift```
+* ```cm_wheelup```
+* ```cm_wheeldown```
