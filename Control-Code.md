@@ -4,8 +4,8 @@ It's basically a unified replacement of ```vk_```, ```mb_```, ```ord()``` (etc.)
 
 ##Examples##
 Examples of control codes.
-* ck_a
-* ck_5
-* ck_space
-* cm_left
-* cm_wheelup
+* ```ck_a```
+* ```ck_5```
+* ```ck_space```
+* ```cm_left```
+* ```cm_wheelup```
